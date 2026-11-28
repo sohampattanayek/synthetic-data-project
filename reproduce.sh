@@ -66,6 +66,13 @@ for d in credit covertype; do
   fi
 done
 
+step "figure and LaTeX tables for the two datasets (paper/)"
+if [ "$OUT" = results ] && [ -f results/datasets_analysis/baselines.csv ]; then
+  python paper/make_datasets_figure.py results paper > /dev/null
+else
+  echo "skipped (writes into paper/; needs results/datasets_analysis/baselines.csv from dataset_baselines.py)"
+fi
+
 step "Mantis map separation"
 if [ "$OUT" = results ]; then
   python map_separation.py results/mantis/map_audit.csv.gz audit results/mantis/map_drift.csv.gz drift > /dev/null

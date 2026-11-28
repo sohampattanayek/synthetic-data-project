@@ -119,6 +119,8 @@ python changepoints.py --pilot results/pilot_s{0,1,2,3,4} --spiked results/spike
 | `paper/` | draft paper (LaTeX, IEEE conference format); `python paper/make_figures.py results paper/figures` rebuilds its main figure from the logged runs |
 | `mantis_export.py` | writes real and synthetic rows at several epochs to CSV for a Mantis map |
 | `map_separation.py` | measures how well groups of rows separate on an exported Mantis map (10-nearest-neighbour on the 2-D positions) |
+| `dataset_baselines.py` | largest-class rate and train-on-real accuracy per dataset and seed (needs the raw files in `data/`) |
+| `paper/make_datasets_figure.py` | figure and LaTeX tables for credit default and Covertype, from `results/` |
 
 ## Roadmap
 
